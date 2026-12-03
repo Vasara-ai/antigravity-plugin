@@ -19,10 +19,15 @@ You need a Vasara account. Your account sets the jurisdiction: Poland or Lithuan
 ## Setup and sign-in
 
 1. Install Vasara from the Antigravity Marketplace.
-2. Sign in. In the Antigravity app, open **Customizations** → **Installed** → **Vasara** and click **Authenticate** next to the `vasara` MCP server. In the CLI, open `/plugin`, expand `vasara` and choose **Sign in**. You can also just ask a legal question: Antigravity then asks you to sign in.
-3. Sign in to Vasara in the browser window that opens and approve access. If Antigravity shows an authorization code, paste it back into Antigravity.
+2. Ask Antigravity a legal question, for example: "Find rulings where a court reduced an excessive contractual penalty."
+3. Antigravity asks you to sign in to Vasara. Sign in with your Vasara account in the browser window that opens, and allow access.
+4. If Antigravity then shows a code, copy it and paste it back into Antigravity.
 
-The plugin connects to the Vasara MCP server at `https://mcp.vasara.ai` with OAuth. It needs no API key.
+That is all. You do not need an API key or any other settings.
+
+If Antigravity does not ask you to sign in, open **Customizations** → **Installed** → **Vasara** and click **Authenticate**.
+
+For your IT team: the plugin connects to the Vasara server at `https://mcp.vasara.ai` and uses a standard OAuth sign-in.
 
 ## Privacy and support
 
