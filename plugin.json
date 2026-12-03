@@ -1,0 +1,36 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "vasara",
+  "displayName": "Vasara",
+  "description": "Reliable Polish, Lithuanian and EU legal sources – legal acts and court rulings, including ECJ rulings, plus ECHR case law. Every result has a link your agent can cite.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find rulings on contractual penalties that courts held to be grossly excessive and reduced.",
+    "Wyszukaj orzecznictwo, w którym sądy uznały zastrzeżoną w umowie karę umowną za rażąco wygórowaną i dokonały jej miarkowania.",
+    "Rask teismų sprendimus, kuriuose sutartyje numatytos netesybos pripažintos aiškiai per didelėmis ir sumažintos."
+  ],
+  "author": {
+    "name": "Vasara",
+    "email": "hello@vasara.ai",
+    "url": "https://vasara.ai"
+  },
+  "homepage": "https://vasara.ai",
+  "repository": "https://github.com/Vasara-ai/antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "law",
+    "legal-research",
+    "case-law",
+    "lithuania",
+    "poland",
+    "eu",
+    "ecj",
+    "cjeu",
+    "echr",
+    "rulings",
+    "legislation",
+    "mcp"
+  ]
+}
