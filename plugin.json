@@ -3,7 +3,7 @@
   "name": "vasara",
   "displayName": "Vasara",
   "description": "Reliable Polish, Lithuanian and EU legal sources – legal acts and court rulings, including ECJ rulings, plus ECHR case law. Every result has a link your agent can cite.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Find rulings on contractual penalties that courts held to be grossly excessive and reduced.",
@@ -15,7 +15,7 @@
     "email": "hello@vasara.ai",
     "url": "https://vasara.ai"
   },
-  "homepage": "https://vasara.ai",
+  "homepage": "https://vasara.ai/plugin#antigravity",
   "repository": "https://github.com/Vasara-ai/antigravity-plugin",
   "license": "MIT",
   "keywords": [

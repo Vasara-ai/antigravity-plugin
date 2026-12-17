@@ -10,13 +10,15 @@ Vasara connects your Antigravity agent to the legal sources required for profess
 - Rulings of the Court of Justice of the EU (ECJ), including Advocate General opinions, and of the European Court of Human Rights (ECHR). Pro and Max.
 - Guidance of state bodies and municipalities. Pro and Max.
 
-You can also work with your case documents in Vasara: create a project, upload documents, search and read them, and build and run Insight Grids.
+You can also work with your case documents in Vasara: create a folder, upload documents, search and read them, and build and run Insight Grids.
 
 ## Requirements
 
-You need a Vasara account. Your account sets the jurisdiction: Poland or Lithuania. The agent searches the national sources of that country only. EU, ECJ and ECHR sources, guidance of state bodies and municipalities, and earlier editions of acts need a Pro or Max plan. Create a free account at [vasara.ai](https://vasara.ai).
+You need a Vasara account. Your account sets the jurisdiction: Poland or Lithuania. The agent searches the national sources of that country only. EU, ECJ and ECHR sources, guidance of state bodies and municipalities, and earlier editions of acts need a Pro or Max plan. Create a free account at [app.vasara.ai/signup](https://app.vasara.ai/signup).
 
 ## Setup and sign-in
+
+The setup steps are also on the Vasara website: [vasara.ai/plugin](https://vasara.ai/plugin#antigravity).
 
 1. Install Vasara from the Antigravity Marketplace.
 2. Ask Antigravity a legal question, for example: "Find rulings where a court reduced an excessive contractual penalty."
@@ -25,7 +27,7 @@ You need a Vasara account. Your account sets the jurisdiction: Poland or Lithuan
 
 That is all. You do not need an API key or any other settings.
 
-If Antigravity does not ask you to sign in, open **Customizations** → **Installed** → **Vasara** and click **Authenticate**.
+If Antigravity does not ask you to sign in, open **Plugins** → **Installed** → **Vasara** and click **Authenticate**.
 
 For your IT team: the plugin connects to the Vasara server at `https://mcp.vasara.ai` and uses a standard OAuth sign-in.
 
